@@ -1,0 +1,23 @@
+# virtual environment
+.venv/
+
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+#src
+src
+
+# jupyter
+.ipynb_checkpoints/
+
+# os
+.DS_Store
+
+# uv
+.uv/
+
+#data
+data
